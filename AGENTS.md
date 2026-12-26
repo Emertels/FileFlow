@@ -13,7 +13,7 @@
 
 - **Application Name:** `FileFlow`
 - **Application ID / Package:** `com.fileflow.app`
-- **Current Version:** `1.1.0` (versionCode: `2`)
+- **Current Version:** `1.0.0` (versionCode: `1`)
 - **Target Platform:** Android 6.0 (API 23) up to Android 15 (API 36/37).
 - **Core Purpose:** High-speed, local-only peer-to-peer file sharing between Android Smartphones, Android Tablets, Android TV, Google TV, and TV Boxes.
 - **Architectural Essence:** 100% offline, zero cloud servers, zero tracking, TLS 1.3/1.2 end-to-end encryption with RSA 2048-bit certificate pinning, manual dependency injection (`AppGraph`), dual UI (Jetpack Compose Mobile + `androidx.tv.material3` Compose TV), and byte-level transfer resumption.

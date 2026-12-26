@@ -13,7 +13,7 @@
 
 - **Nome da Aplicação:** `FileFlow`
 - **Identificador de Pacote:** `com.fileflow.app`
-- **Versão Atual:** `1.1.0` (versionCode: `2`)
+- **Versão Atual:** `1.0.0` (versionCode: `1`)
 - **Plataformas Alvo:** Android 6.0 (API 23) até Android 15 (API 36/37).
 - **Objetivo Principal:** Compartilhamento direto e veloz de arquivos ponto a ponto na rede local entre Celulares Android, Tablets, Android TV, Google TV e TV Boxes.
 - **Fundamentos Arquiteturais:** 100% offline, sem servidores em nuvem, sem telemetria, criptografia TLS 1.3/1.2 com fixação (*pinning*) de certificado RSA de 2048 bits, injeção manual de dependências (`AppGraph`), interface dupla (Jetpack Compose Mobile + `androidx.tv.material3` Compose TV) e retomada de transferências por deslocamento de bytes confirmados.
