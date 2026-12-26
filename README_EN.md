@@ -138,49 +138,9 @@ Every message on the wire adheres to an efficient 5-byte header framing:
 
 ---
 
-## 🛠️ Building from Source
+## 📲 Download (Releases)
 
-### Prerequisites
-- **JDK 17** or higher (Java 17 / 21 LTS recommended)
-- **Android SDK** with build-tools and platform API level 36 or 37
-- Gradle 9.x+ (or use Android Studio Ladybug / Meerkat / newer)
-
-### Build Commands
-
-```bash
-# Clone the repository
-git clone https://github.com/Emertels/FileFlow.git
-cd FileFlow
-
-# Copy local properties template and configure your Android SDK path
-cp local.properties.example local.properties
-
-# Run core JVM unit and end-to-end tests (TLS in-memory on localhost)
-./gradlew test
-
-# Assemble Debug APK (includes Compose TV & Mobile in a unified APK)
-./gradlew assembleDebug
-
-# Build Release Android App Bundle (AAB)
-./gradlew bundleRelease
-```
-
-The resulting debug APK is generated at:
-```text
-app/build/outputs/apk/debug/app-debug.apk
-```
-
----
-
-## 📲 Prebuilt Release APK
-
-A precompiled release APK is available directly in the repository root:
-- [`FileFlow-v1.0.1.apk`](FileFlow-v1.0.1.apk) (Ready to install via ADB, USB drive, or Downloader on Android TV).
-
-```bash
-# Install to device via ADB
-adb install -r FileFlow-v1.0.1.apk
-```
+The official compiled APK is available in the **[Releases](https://github.com/Emertels/FileFlow/releases)** tab of the repository.
 
 ---
 
@@ -195,3 +155,25 @@ adb install -r FileFlow-v1.0.1.apk
 - [ ] Directory transfer with recursive folder hierarchy preservation
 - [ ] Local web interface (transfer files from PC/Mac browser to Android TV via HTTP)
 - [ ] Parallel socket multiplexing for multi-gigabit Wi-Fi 6/7 links
+
+---
+
+## 👨‍💻 About the Author & Official Links
+
+Developed and maintained by **Emerson Teles** (known in the community as **Emertels**).
+
+Technology, computing, electronics, gaming, advanced system maintenance enthusiast, and technical software translator/localizer for Brazilian Portuguese (PT-BR). Developer focused on practical utilities, productivity tools, smart automation, and system fixes for the community.
+
+### 🌐 Connect with me & Official Communities
+
+<div align="left">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Emertels-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/emertels)
+[![Website](https://img.shields.io/badge/Website-Emerson_Teles-0070F3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://emertels.github.io)
+[![Discord](https://img.shields.io/badge/Discord-Emertels%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://emertels.github.io/discord)
+[![X / Twitter](https://img.shields.io/badge/X_Twitter-@emertels-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/emertels)
+[![YouTube](https://img.shields.io/badge/YouTube-Emerson_Teles-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@emersonteles2379)
+[![Telegram](https://img.shields.io/badge/Telegram-Aplicativos%20Mods-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/apksmodsandroid)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Project-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/emertels)
+
+</div>

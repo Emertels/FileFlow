@@ -138,49 +138,9 @@ Todo frame que trafega na rede segue um cabeçalho compacto de 5 bytes:
 
 ---
 
-## 🛠️ Como Compilar
+## 📲 Download (Releases)
 
-### Pré-requisitos
-- **JDK 17** ou superior (Java 17 ou 21 LTS recomendado)
-- **Android SDK** com build-tools e plataforma API 36 ou 37 instalados
-- Gradle 9.x+ (ou abra diretamente no Android Studio moderno)
-
-### Comandos de Compilação
-
-```bash
-# Clone o repositório
-git clone https://github.com/Emertels/FileFlow.git
-cd FileFlow
-
-# Copie o arquivo de propriedades locais e aponte para o seu Android SDK
-cp local.properties.example local.properties
-
-# Execute os testes unitários dos módulos core (JVM, TLS em localhost)
-./gradlew test
-
-# Gere o APK de Debug (único APK compatível com Celular e TV)
-./gradlew assembleDebug
-
-# Gere o Android App Bundle (AAB) para a Play Store
-./gradlew bundleRelease
-```
-
-O APK de teste é gerado no caminho:
-```text
-app/build/outputs/apk/debug/app-debug.apk
-```
-
----
-
-## 📲 APK Pré-compilado
-
-Para facilitar a instalação imediata em dispositivos físicos ou em TV Boxes, o APK pré-compilado está disponível na raiz do repositório:
-- [`FileFlow-v1.0.1.apk`](FileFlow-v1.0.1.apk) (Pronto para instalação via ADB, pendrive ou aplicativo Downloader na TV).
-
-```bash
-# Instalação rápida via ADB
-adb install -r FileFlow-v1.0.1.apk
-```
+O APK oficial compilado está disponível na aba **[Releases](https://github.com/Emertels/FileFlow/releases)** do repositório.
 
 ---
 
@@ -195,3 +155,25 @@ adb install -r FileFlow-v1.0.1.apk
 - [ ] Transferência de pastas completas preservando a estrutura de subdiretórios
 - [ ] Interface web local (envio de arquivos do navegador do PC/Mac para a TV via HTTP)
 - [ ] Multiplexação de streams paralelos para conexões Wi-Fi 6/7 ultra-rápidas
+
+---
+
+## 👨‍💻 Sobre o Autor & Redes Oficiais
+
+Desenvolvido e mantido por **Emerson Teles** (conhecido na comunidade como **Emertels**).
+
+Entusiasta de tecnologia, informática, eletrônica, jogos, manutenção avançada de sistemas e tradução/localização técnica de softwares para Português do Brasil (PT-BR). Desenvolvedor focado em utilitários práticos, ferramentas de produtividade, automação inteligente e correções de sistema para a comunidade.
+
+### 🌐 Conecte-se comigo & Comunidades Oficiais
+
+<div align="left">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Emertels-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/emertels)
+[![Website](https://img.shields.io/badge/Website-Emerson_Teles-0070F3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://emertels.github.io)
+[![Discord](https://img.shields.io/badge/Discord-Emertels%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://emertels.github.io/discord)
+[![X / Twitter](https://img.shields.io/badge/X_Twitter-@emertels-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/emertels)
+[![YouTube](https://img.shields.io/badge/YouTube-Emerson_Teles-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@emersonteles2379)
+[![Telegram](https://img.shields.io/badge/Telegram-Aplicativos%20Mods-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/apksmodsandroid)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Apoiar%20Projeto-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/emertels)
+
+</div>
