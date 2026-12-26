@@ -3,8 +3,8 @@
 > **Audience:** This document is designed for Autonomous AI Coding Agents (such as Google Antigravity, Claude Code, Cursor, Copilot) and senior software engineers who will maintain, extend, or build upon the **FileFlow** codebase.
 
 <p align="center">
-  <a href="AGENTS.md"><b>🇺🇸 English Version</b></a> |
-  <a href="AGENTS_PT-BR.md"><b>🇧🇷 Versão em Português</b></a>
+  <a href="AGENTS_PT-BR.md"><b>🇧🇷 Versão em Português</b></a> |
+  <a href="AGENTS.md"><b>🇺🇸 English Version</b></a>
 </p>
 
 ---

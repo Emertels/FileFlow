@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="README.md"><b>🇺🇸 English</b></a> |
-  <a href="README_PT-BR.md"><b>🇧🇷 Português (Brasil)</b></a>
+  <a href="README_PT-BR.md"><b>🇧🇷 Português (Brasil)</b></a> |
+  <a href="README.md"><b>🇺🇸 English</b></a>
 </p>
 
 <p align="center">
