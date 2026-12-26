@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FileFlow</string>
+
+    <string name="nav_home">Главная</string>
+    <string name="nav_transfers">Передачи</string>
+    <string name="nav_history">История</string>
+    <string name="nav_settings">Настройки</string>
+
+    <string name="home_send">Отправить</string>
+    <string name="home_send_desc">Выберите файлы и устройство назначения</string>
+    <string name="home_receive">Получить</string>
+    <string name="home_receive_desc">Дождитесь передачи с другого устройства</string>
+    <string name="home_devices">Доступные устройства</string>
+    <string name="home_no_devices">Устройства не найдены</string>
+    <string name="home_no_devices_hint">Убедитесь, что другое устройство в той же сети Wi-Fi (или Ethernet) с открытым FileFlow. На телефоне используйте "Подключиться по IP", если обнаружение не срабатывает.</string>
+    <string name="home_manual_ip">Подключиться по IP</string>
+    <string name="error_no_network">Локальная сеть недоступна. Подключитесь к Wi-Fi или Ethernet-кабелю (работает без интернета).</string>
+
+    <string name="send_title">Отправить файлы</string>
+    <string name="send_pick">Выбрать файлы</string>
+    <string name="send_pick_media">Фото и видео</string>
+    <string name="send_selected">Файлов: %1$d · %2$s</string>
+    <string name="send_to">Отправить</string>
+    <string name="send_start">Отправить сейчас</string>
+    <string name="common_remove">Убрать</string>
+    <string name="manual_title">Ручное подключение</string>
+    <string name="manual_hint">Введите IP принимающего устройства. В первый раз оно запросит подтверждение на экране.</string>
+    <string name="manual_ip">IP-адрес</string>
+    <string name="manual_port">Порт</string>
+    <string name="common_connect">Подключить</string>
+    <string name="common_cancel">Отмена</string>
+    <string name="common_back">Назад</string>
+    <string name="common_save">Сохранить</string>
+
+    <string name="receive_title">Получение файлов</string>
+    <string name="receive_waiting">Ожидание подключений в локальной сети…</string>
+    <string name="receive_port_error">Не удалось открыть порт приёма. Закройте другие приложения передачи и попробуйте снова.</string>
+    <string name="receive_ip_label">IP:</string>
+    <string name="receive_stopped">Приём остановлен.</string>
+    <string name="receive_stop">Прекратить ожидание</string>
+    <string name="receive_incoming_title">Запрос на передачу</string>
+    <string name="receive_incoming_from">%1$s хочет отправить файлы:</string>
+    <string name="receive_incoming_files">файл(ов)</string>
+    <string name="receive_incoming_untrusted">Устройство ещё не доверенное — оно будет зарегистрировано при принятии.</string>
+    <string name="receive_duplicate_ask">Некоторые файлы уже существуют в месте назначения. Что сделать?</string>
+    <string name="receive_accept">Принять</string>
+    <string name="receive_reject">Отклонить</string>
+    <string name="policy_ask">Спрашивать</string>
+    <string name="policy_rename">Переименовать</string>
+    <string name="policy_overwrite">Перезаписать</string>
+    <string name="policy_skip">Пропустить</string>
+
+
+    <string name="transfers_empty">Нет активных передач.</string>
+    <string name="transfers_peer">Для %1$s</string>
+    <string name="transfers_peer_received">От %1$s</string>
+    <string name="transfers_files_summary">Файлов: %1$d · %2$s</string>
+    <string name="transfers_progress_detail">%1$s из %2$s (%3$d%%)</string>
+    <string name="action_pause">Пауза</string>
+    <string name="action_resume">Продолжить</string>
+    <string name="action_cancel">Отменить</string>
+    <string name="state_pending">В очереди</string>
+    <string name="state_connecting">Подключение</string>
+    <string name="state_transferring">Передача</string>
+    <string name="state_paused">Пауза</string>
+    <string name="state_completed">Завершено</string>
+    <string name="state_failed">Ошибка</string>
+    <string name="state_canceled">Отменено</string>
+
+    <string name="history_empty">Здесь пока пусто.</string>
+    <string name="history_clear">Очистить историю</string>
+    <string name="history_summary">Файлов: %1$d · %2$s</string>
+    <string name="history_location">Сохранено в: %1$s</string>
+
+    <string name="settings_theme">Тема</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_auto">Автоматически</string>
+    <string name="settings_language">Язык</string>
+    <string name="language_system">Система</string>
+    <string name="settings_device_name">Имя устройства</string>
+    <string name="settings_destination">Папка назначения для полученных файлов</string>
+    <string name="settings_destination_current">Текущая: %1$s</string>
+    <string name="settings_destination_pick">Выбрать папку</string>
+    <string name="settings_destination_default">По умолчанию</string>
+    <string name="settings_duplicates">Дубликаты файлов</string>
+    <string name="settings_auto_accept">Автопринятие от доверенных устройств</string>
+    <string name="settings_auto_accept_desc">Передачи от уже сопряжённых устройств начинаются без подтверждения.</string>
+    <string name="settings_about">FileFlow — прямая передача в локальной сети без интернета. Аутентифицированные и зашифрованные (TLS) соединения.</string>
+
+    <string name="receive_saved_snackbar">Файл сохранён: %1$s</string>
+    <string name="notif_sending">Отправка файлов…</string>
+    <string name="notif_receiving">Получение файлов…</string>
+    <string name="receive_always_on_hint">Приём активен, пока FileFlow открыт. Откройте FileFlow на другом устройстве и отправляйте напрямую.</string>
+    <string name="home_this_device">Это устройство</string>
+    <string name="report_send">Отправить отчёт о проблеме</string>
+    <string name="tv_pick_files_hint">Выберите файлы слева</string>
+    <string name="tv_selected_count">%1$d выбрано — OK на устройстве отправит</string>
+    <string name="saved_ok">Сохранено успешно</string>
+    <string name="action_install">Установить</string>
+    <string name="action_clear_all">Очистить всё</string>
+    <string name="transfers_active">В процессе</string>
+    <string name="transfers_finished">Завершённые</string>
+    <string name="transfers_past">Ранее</string>
+    <string name="action_refresh">Обновить</string>
+    <string name="notif_ready">Готов к приёму</string>
+    <string name="notif_transferring">Передача в процессе</string>
+    <string name="notif_progress_text">Завершено: %1$d%%</string>
+    <string name="channel_progress">Передачи</string>
+    <string name="channel_events">События</string>
+
+    <string name="tv_home_hint">Используйте стрелки пульта и OK для выбора.</string>
+    <string name="media_video">Видео</string>
+    <string name="media_photo">Фото</string>
+    <string name="media_audio">Музыка</string>
+    <string name="media_download">Загрузки</string>
+    <!-- Категории файлов -->
+    <string name="cat_all">Все</string>
+    <string name="cat_apps">Приложения</string>
+    <string name="cat_videos">Видео</string>
+    <string name="cat_images">Изображения</string>
+    <string name="cat_audio">Аудио</string>
+    <string name="cat_documents">Документы</string>
+    <string name="cat_other">Другое</string>
+</resources>

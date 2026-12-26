@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fundo de abertura: escuro da identidade com a marca centralizada —
+     evita a tela totalmente preta enquanto o app carrega em TVs simples. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/window_bg" />
+    <item
+        android:drawable="@drawable/ic_launcher"
+        android:gravity="center" />
+</layer-list>

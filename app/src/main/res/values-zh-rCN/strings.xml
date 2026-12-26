@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FileFlow</string>
+
+    <string name="nav_home">首页</string>
+    <string name="nav_transfers">传输</string>
+    <string name="nav_history">历史记录</string>
+    <string name="nav_settings">设置</string>
+
+    <string name="home_send">发送</string>
+    <string name="home_send_desc">选择文件并选择目标设备</string>
+    <string name="home_receive">接收</string>
+    <string name="home_receive_desc">等待其他设备发送</string>
+    <string name="home_devices">可用设备</string>
+    <string name="home_no_devices">未找到设备</string>
+    <string name="home_no_devices_hint">请确认另一台设备在同一 Wi-Fi（或以太网）且已打开 FileFlow。如果自动检测失败，可在手机上使用"通过 IP 连接"。</string>
+    <string name="home_manual_ip">通过 IP 连接</string>
+    <string name="error_no_network">没有可用的本地网络。请连接 Wi-Fi 或以太网线（无需互联网即可使用）。</string>
+
+    <string name="send_title">发送文件</string>
+    <string name="send_pick">选择文件</string>
+    <string name="send_pick_media">照片和视频</string>
+    <string name="send_selected">%1$d 个文件 · %2$s</string>
+    <string name="send_to">发送到</string>
+    <string name="send_start">立即发送</string>
+    <string name="common_remove">移除</string>
+    <string name="manual_title">手动连接</string>
+    <string name="manual_hint">输入接收设备的 IP 地址。首次连接时，对方屏幕会请求确认。</string>
+    <string name="manual_ip">IP 地址</string>
+    <string name="manual_port">端口</string>
+    <string name="common_connect">连接</string>
+    <string name="common_cancel">取消</string>
+    <string name="common_back">返回</string>
+    <string name="common_save">保存</string>
+
+    <string name="receive_title">接收文件</string>
+    <string name="receive_waiting">正在等待本地网络中的连接…</string>
+    <string name="receive_port_error">无法打开接收端口。请关闭其他传输应用后重试。</string>
+    <string name="receive_ip_label">IP：</string>
+    <string name="receive_stopped">已停止接收。</string>
+    <string name="receive_stop">停止等待</string>
+    <string name="receive_incoming_title">传输请求</string>
+    <string name="receive_incoming_from">%1$s 想发送文件：</string>
+    <string name="receive_incoming_files">个文件</string>
+    <string name="receive_incoming_untrusted">设备尚未受信任——接受后将自动注册。</string>
+    <string name="receive_duplicate_ask">目标位置已存在部分同名文件。如何处理？</string>
+    <string name="receive_accept">接受</string>
+    <string name="receive_reject">拒绝</string>
+    <string name="policy_ask">询问</string>
+    <string name="policy_rename">重命名</string>
+    <string name="policy_overwrite">覆盖</string>
+    <string name="policy_skip">跳过</string>
+
+
+    <string name="transfers_empty">暂无进行中的传输。</string>
+    <string name="transfers_peer">发送给 %1$s</string>
+    <string name="transfers_peer_received">来自 %1$s</string>
+    <string name="transfers_files_summary">%1$d 个文件 · %2$s</string>
+    <string name="transfers_progress_detail">%1$s / %2$s（%3$d%%）</string>
+    <string name="action_pause">暂停</string>
+    <string name="action_resume">继续</string>
+    <string name="action_cancel">取消</string>
+    <string name="state_pending">排队中</string>
+    <string name="state_connecting">连接中</string>
+    <string name="state_transferring">传输中</string>
+    <string name="state_paused">已暂停</string>
+    <string name="state_completed">已完成</string>
+    <string name="state_failed">失败</string>
+    <string name="state_canceled">已取消</string>
+
+    <string name="history_empty">暂无记录。</string>
+    <string name="history_clear">清除历史记录</string>
+    <string name="history_summary">%1$d 个文件 · %2$s</string>
+    <string name="history_location">保存至：%1$s</string>
+
+    <string name="settings_theme">主题</string>
+    <string name="theme_dark">深色</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_auto">自动</string>
+    <string name="settings_language">语言</string>
+    <string name="language_system">系统</string>
+    <string name="settings_device_name">设备名称</string>
+    <string name="settings_destination">接收文件的保存位置</string>
+    <string name="settings_destination_current">当前：%1$s</string>
+    <string name="settings_destination_pick">选择文件夹</string>
+    <string name="settings_destination_default">使用默认</string>
+    <string name="settings_duplicates">重复文件</string>
+    <string name="settings_auto_accept">自动接受受信任设备</string>
+    <string name="settings_auto_accept_desc">来自已配对设备的传输将无需确认直接开始。</string>
+    <string name="settings_about">FileFlow — 本地网络直连传输，无需互联网。采用经身份验证的加密连接（TLS）。</string>
+
+    <string name="receive_saved_snackbar">文件已保存：%1$s</string>
+    <string name="notif_sending">正在发送文件…</string>
+    <string name="notif_receiving">正在接收文件…</string>
+    <string name="receive_always_on_hint">只要 FileFlow 处于打开状态，接收就会保持启用。在另一台设备上打开 FileFlow 即可直接发送。</string>
+    <string name="home_this_device">本设备</string>
+    <string name="report_send">发送问题报告</string>
+    <string name="tv_pick_files_hint">在左侧选择文件</string>
+    <string name="tv_selected_count">已选 %1$d 个 — 按设备的 OK 即发送</string>
+    <string name="saved_ok">保存成功</string>
+    <string name="action_install">安装</string>
+    <string name="action_clear_all">全部清除</string>
+    <string name="transfers_active">进行中</string>
+    <string name="transfers_finished">已完成</string>
+    <string name="transfers_past">更早</string>
+    <string name="action_refresh">刷新</string>
+    <string name="notif_ready">准备接收</string>
+    <string name="notif_transferring">传输进行中</string>
+    <string name="notif_progress_text">已完成 %1$d%%</string>
+    <string name="channel_progress">传输</string>
+    <string name="channel_events">事件</string>
+
+    <string name="tv_home_hint">使用遥控器方向键和 OK 键进行选择。</string>
+    <string name="media_video">视频</string>
+    <string name="media_photo">图片</string>
+    <string name="media_audio">音乐</string>
+    <string name="media_download">下载</string>
+    <!-- 文件分类 -->
+    <string name="cat_all">全部</string>
+    <string name="cat_apps">应用</string>
+    <string name="cat_videos">视频</string>
+    <string name="cat_images">图片</string>
+    <string name="cat_audio">音频</string>
+    <string name="cat_documents">文档</string>
+    <string name="cat_other">其他</string>
+</resources>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FileFlow</string>
+
+    <string name="nav_home">ホーム</string>
+    <string name="nav_transfers">転送</string>
+    <string name="nav_history">履歴</string>
+    <string name="nav_settings">設定</string>
+
+    <string name="home_send">送信</string>
+    <string name="home_send_desc">ファイルを選び、転送先デバイスを選択</string>
+    <string name="home_receive">受信</string>
+    <string name="home_receive_desc">相手のデバイスからの送信を待ちます</string>
+    <string name="home_devices">利用可能なデバイス</string>
+    <string name="home_no_devices">デバイスが見つかりません</string>
+    <string name="home_no_devices_hint">相手のデバイスが同じWi-Fi（またはEthernet）でFileFlowを開いていることを確認してください。検出しない場合は携帯で「IPで接続」を使います。</string>
+    <string name="home_manual_ip">IPで接続</string>
+    <string name="error_no_network">ローカルネットワークが利用できません。Wi-FiまたはEthernetケーブルに接続してください（インターネット不要）。</string>
+
+    <string name="send_title">ファイルを送信</string>
+    <string name="send_pick">ファイルを選択</string>
+    <string name="send_pick_media">写真と動画</string>
+    <string name="send_selected">%1$d 件のファイル · %2$s</string>
+    <string name="send_to">送信先</string>
+    <string name="send_start">今すぐ送信</string>
+    <string name="common_remove">削除</string>
+    <string name="manual_title">手動接続</string>
+    <string name="manual_hint">受信側デバイスのIPアドレスを入力してください。初回のみ相手の画面で確認を求められます。</string>
+    <string name="manual_ip">IPアドレス</string>
+    <string name="manual_port">ポート</string>
+    <string name="common_connect">接続</string>
+    <string name="common_cancel">キャンセル</string>
+    <string name="common_back">戻る</string>
+    <string name="common_save">保存</string>
+
+    <string name="receive_title">ファイルを受信</string>
+    <string name="receive_waiting">ローカルネットワークでの接続を待機中…</string>
+    <string name="receive_port_error">受信ポートを開けませんでした。他の転送アプリを閉じてから再試行してください。</string>
+    <string name="receive_ip_label">IP:</string>
+    <string name="receive_stopped">受信を終了しました。</string>
+    <string name="receive_stop">待機を停止</string>
+    <string name="receive_incoming_title">転送リクエスト</string>
+    <string name="receive_incoming_from">%1$s がファイルを送信しようとしています:</string>
+    <string name="receive_incoming_files">件のファイル</string>
+    <string name="receive_incoming_untrusted">このデバイスは未登録です — 承認すると登録されます。</string>
+    <string name="receive_duplicate_ask">一部のファイルは転送先に既に存在します。どうしますか？</string>
+    <string name="receive_accept">承認</string>
+    <string name="receive_reject">拒否</string>
+    <string name="policy_ask">確認する</string>
+    <string name="policy_rename">名前を変更</string>
+    <string name="policy_overwrite">上書き</string>
+    <string name="policy_skip">スキップ</string>
+
+
+    <string name="transfers_empty">進行中の転送はありません。</string>
+    <string name="transfers_peer">宛先: %1$s</string>
+    <string name="transfers_peer_received">送信元: %1$s</string>
+    <string name="transfers_files_summary">%1$d 件のファイル · %2$s</string>
+    <string name="transfers_progress_detail">%1$s / %2$s（%3$d%%）</string>
+    <string name="action_pause">一時停止</string>
+    <string name="action_resume">再開</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="state_pending">待機中</string>
+    <string name="state_connecting">接続中</string>
+    <string name="state_transferring">転送中</string>
+    <string name="state_paused">一時停止中</string>
+    <string name="state_completed">完了</string>
+    <string name="state_failed">失敗</string>
+    <string name="state_canceled">キャンセル済み</string>
+
+    <string name="history_empty">まだ何もありません。</string>
+    <string name="history_clear">履歴を消去</string>
+    <string name="history_summary">%1$d 件のファイル · %2$s</string>
+    <string name="history_location">保存先: %1$s</string>
+
+    <string name="settings_theme">テーマ</string>
+    <string name="theme_dark">ダーク</string>
+    <string name="theme_light">ライト</string>
+    <string name="theme_auto">自動</string>
+    <string name="settings_language">言語</string>
+    <string name="language_system">システム</string>
+    <string name="settings_device_name">デバイス名</string>
+    <string name="settings_destination">受信ファイルの保存先フォルダー</string>
+    <string name="settings_destination_current">現在: %1$s</string>
+    <string name="settings_destination_pick">フォルダーを選択</string>
+    <string name="settings_destination_default">デフォルトを使用</string>
+    <string name="settings_duplicates">重複ファイル</string>
+    <string name="settings_auto_accept">信頼済みデバイスから自動承認</string>
+    <string name="settings_auto_accept_desc">ペアリング済みデバイスからの転送は確認なしで開始されます。</string>
+    <string name="settings_about">FileFlow — インターネット不要のローカルネットワーク直接転送。認証・暗号化（TLS）された接続。</string>
+
+    <string name="receive_saved_snackbar">ファイルを保存しました：%1$s</string>
+    <string name="notif_sending">ファイルを送信中…</string>
+    <string name="notif_receiving">ファイルを受信中…</string>
+    <string name="receive_always_on_hint">FileFlowが開いている間、受信は常に有効です。相手のデバイスでFileFlowを開いて直接送信してください。</string>
+    <string name="home_this_device">このデバイス</string>
+    <string name="report_send">問題レポートを送信</string>
+    <string name="tv_pick_files_hint">左でファイルを選択</string>
+    <string name="tv_selected_count">%1$d 件選択 — デバイスでOKを押すと送信</string>
+    <string name="saved_ok">保存しました</string>
+    <string name="action_install">インストール</string>
+    <string name="action_clear_all">すべて消去</string>
+    <string name="transfers_active">進行中</string>
+    <string name="transfers_finished">完了</string>
+    <string name="transfers_past">以前の記録</string>
+    <string name="action_refresh">更新</string>
+    <string name="notif_ready">受信待機中</string>
+    <string name="notif_transferring">転送中</string>
+    <string name="notif_progress_text">%1$d%% 完了</string>
+    <string name="channel_progress">転送</string>
+    <string name="channel_events">イベント</string>
+
+    <string name="tv_home_hint">リモコンの方向ボタンとOKで選択します。</string>
+    <string name="media_video">動画</string>
+    <string name="media_photo">写真</string>
+    <string name="media_audio">音楽</string>
+    <string name="media_download">ダウンロード</string>
+    <!-- ファイルカテゴリ -->
+    <string name="cat_all">すべて</string>
+    <string name="cat_apps">アプリ</string>
+    <string name="cat_videos">動画</string>
+    <string name="cat_images">画像</string>
+    <string name="cat_audio">音声</string>
+    <string name="cat_documents">ドキュメント</string>
+    <string name="cat_other">その他</string>
+</resources>

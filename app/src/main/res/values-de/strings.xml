@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FileFlow</string>
+
+    <string name="nav_home">Start</string>
+    <string name="nav_transfers">Übertragungen</string>
+    <string name="nav_history">Verlauf</string>
+    <string name="nav_settings">Einstellungen</string>
+
+    <string name="home_send">Senden</string>
+    <string name="home_send_desc">Dateien auswählen und Zielgerät wählen</string>
+    <string name="home_receive">Empfangen</string>
+    <string name="home_receive_desc">Warte auf die Übertragung vom anderen Gerät</string>
+    <string name="home_devices">Verfügbare Geräte</string>
+    <string name="home_no_devices">Keine Geräte gefunden</string>
+    <string name="home_no_devices_hint">Stelle sicher, dass das andere Gerät im selben WLAN (oder Ethernet) mit geöffnetem FileFlow ist. Verwende auf dem Handy "Per IP verbinden", wenn die Erkennung fehlschlägt.</string>
+    <string name="home_manual_ip">Per IP verbinden</string>
+    <string name="error_no_network">Kein lokales Netzwerk verfügbar. Verbinde dich mit einem WLAN oder Ethernet-Kabel (funktioniert ohne Internet).</string>
+
+    <string name="send_title">Dateien senden</string>
+    <string name="send_pick">Dateien auswählen</string>
+    <string name="send_pick_media">Fotos und Videos</string>
+    <string name="send_selected">%1$d Datei(en) · %2$s</string>
+    <string name="send_to">Senden an</string>
+    <string name="send_start">Jetzt senden</string>
+    <string name="common_remove">Entfernen</string>
+    <string name="manual_title">Manuelle Verbindung</string>
+    <string name="manual_hint">Gib die IP des Empfangsgeräts ein. Beim ersten Mal fragt es auf dem Bildschirm um Bestätigung.</string>
+    <string name="manual_ip">IP-Adresse</string>
+    <string name="manual_port">Port</string>
+    <string name="common_connect">Verbinden</string>
+    <string name="common_cancel">Abbrechen</string>
+    <string name="common_back">Zurück</string>
+    <string name="common_save">Speichern</string>
+
+    <string name="receive_title">Dateien empfangen</string>
+    <string name="receive_waiting">Warte auf Verbindungen im lokalen Netzwerk…</string>
+    <string name="receive_port_error">Empfangsport konnte nicht geöffnet werden. Schließe andere Transfer-Apps und versuche es erneut.</string>
+    <string name="receive_ip_label">IP:</string>
+    <string name="receive_stopped">Empfang beendet.</string>
+    <string name="receive_stop">Nicht mehr warten</string>
+    <string name="receive_incoming_title">Übertragungsanfrage</string>
+    <string name="receive_incoming_from">%1$s möchte Dateien senden:</string>
+    <string name="receive_incoming_files">Datei(en)</string>
+    <string name="receive_incoming_untrusted">Gerät noch nicht vertraut — es wird bei Annahme registriert.</string>
+    <string name="receive_duplicate_ask">Einige Dateien existieren bereits am Ziel. Was soll geschehen?</string>
+    <string name="receive_accept">Annehmen</string>
+    <string name="receive_reject">Ablehnen</string>
+    <string name="policy_ask">Fragen</string>
+    <string name="policy_rename">Umbenennen</string>
+    <string name="policy_overwrite">Überschreiben</string>
+    <string name="policy_skip">Überspringen</string>
+
+
+    <string name="transfers_empty">Keine laufenden Übertragungen.</string>
+    <string name="transfers_peer">An %1$s</string>
+    <string name="transfers_peer_received">Von %1$s</string>
+    <string name="transfers_files_summary">%1$d Datei(en) · %2$s</string>
+    <string name="transfers_progress_detail">%1$s von %2$s (%3$d%%)</string>
+    <string name="action_pause">Pausieren</string>
+    <string name="action_resume">Fortsetzen</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="state_pending">In Warteschlange</string>
+    <string name="state_connecting">Verbinden</string>
+    <string name="state_transferring">Übertragen</string>
+    <string name="state_paused">Pausiert</string>
+    <string name="state_completed">Abgeschlossen</string>
+    <string name="state_failed">Fehlgeschlagen</string>
+    <string name="state_canceled">Abgebrochen</string>
+
+    <string name="history_empty">Noch nichts hier.</string>
+    <string name="history_clear">Verlauf löschen</string>
+    <string name="history_summary">%1$d Datei(en) · %2$s</string>
+    <string name="history_location">Gespeichert in: %1$s</string>
+
+    <string name="settings_theme">Design</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_auto">Automatisch</string>
+    <string name="settings_language">Sprache</string>
+    <string name="language_system">System</string>
+    <string name="settings_device_name">Gerätename</string>
+    <string name="settings_destination">Zielordner für empfangene Dateien</string>
+    <string name="settings_destination_current">Aktuell: %1$s</string>
+    <string name="settings_destination_pick">Ordner wählen</string>
+    <string name="settings_destination_default">Standard verwenden</string>
+    <string name="settings_duplicates">Doppelte Dateien</string>
+    <string name="settings_auto_accept">Von vertrauten Geräten automatisch annehmen</string>
+    <string name="settings_auto_accept_desc">Übertragungen von bereits gekoppelten Geräten starten ohne Bestätigung.</string>
+    <string name="settings_about">FileFlow — direkte Übertragungen im lokalen Netzwerk, ohne Internet. Authentifizierte und verschlüsselte (TLS) Verbindungen.</string>
+
+    <string name="receive_saved_snackbar">Datei gespeichert: %1$s</string>
+    <string name="notif_sending">Dateien werden gesendet…</string>
+    <string name="notif_receiving">Dateien werden empfangen…</string>
+    <string name="receive_always_on_hint">Der Empfang ist aktiv, solange FileFlow geöffnet ist. Öffne FileFlow auf dem anderen Gerät und sende direkt.</string>
+    <string name="home_this_device">Dieses Gerät</string>
+    <string name="report_send">Problembericht senden</string>
+    <string name="tv_pick_files_hint">Dateien links auswählen</string>
+    <string name="tv_selected_count">%1$d ausgewählt — OK auf einem Gerät sendet</string>
+    <string name="saved_ok">Erfolgreich gespeichert</string>
+    <string name="action_install">Installieren</string>
+    <string name="action_clear_all">Alles löschen</string>
+    <string name="transfers_active">Laufend</string>
+    <string name="transfers_finished">Abgeschlossen</string>
+    <string name="transfers_past">Frühere</string>
+    <string name="action_refresh">Aktualisieren</string>
+    <string name="notif_ready">Bereit zum Empfangen</string>
+    <string name="notif_transferring">Übertragung läuft</string>
+    <string name="notif_progress_text">%1$d%% abgeschlossen</string>
+    <string name="channel_progress">Übertragungen</string>
+    <string name="channel_events">Ereignisse</string>
+
+    <string name="tv_home_hint">Nutze die Pfeiltasten und OK der Fernbedienung.</string>
+    <string name="media_video">Videos</string>
+    <string name="media_photo">Fotos</string>
+    <string name="media_audio">Musik</string>
+    <string name="media_download">Downloads</string>
+    <!-- Dateikategorien -->
+    <string name="cat_all">Alle</string>
+    <string name="cat_apps">Apps</string>
+    <string name="cat_videos">Videos</string>
+    <string name="cat_images">Bilder</string>
+    <string name="cat_audio">Audio</string>
+    <string name="cat_documents">Dokumente</string>
+    <string name="cat_other">Sonstige</string>
+</resources>

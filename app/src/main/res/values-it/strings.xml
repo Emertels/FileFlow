@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FileFlow</string>
+
+    <string name="nav_home">Inizio</string>
+    <string name="nav_transfers">Trasferimenti</string>
+    <string name="nav_history">Cronologia</string>
+    <string name="nav_settings">Impostazioni</string>
+
+    <string name="home_send">Invia</string>
+    <string name="home_send_desc">Scegli i file e il dispositivo di destinazione</string>
+    <string name="home_receive">Ricevi</string>
+    <string name="home_receive_desc">Attendi l\'invio dall\'altro dispositivo</string>
+    <string name="home_devices">Dispositivi disponibili</string>
+    <string name="home_no_devices">Nessun dispositivo trovato</string>
+    <string name="home_no_devices_hint">Assicurati che l\'altro dispositivo sia sulla stessa rete Wi-Fi (o Ethernet) con FileFlow aperto. Sul telefono, usa "Connetti tramite IP" se il rilevamento fallisce.</string>
+    <string name="home_manual_ip">Connetti tramite IP</string>
+    <string name="error_no_network">Nessuna rete locale disponibile. Connettiti a un Wi-Fi o a un cavo Ethernet (funziona senza internet).</string>
+
+    <string name="send_title">Invia file</string>
+    <string name="send_pick">Scegli file</string>
+    <string name="send_pick_media">Foto e video</string>
+    <string name="send_selected">%1$d file · %2$s</string>
+    <string name="send_to">Invia a</string>
+    <string name="send_start">Invia ora</string>
+    <string name="common_remove">Rimuovi</string>
+    <string name="manual_title">Connessione manuale</string>
+    <string name="manual_hint">Digita l\'IP del dispositivo ricevente. La prima volta chiederà conferma a schermo.</string>
+    <string name="manual_ip">Indirizzo IP</string>
+    <string name="manual_port">Porta</string>
+    <string name="common_connect">Connetti</string>
+    <string name="common_cancel">Annulla</string>
+    <string name="common_back">Indietro</string>
+    <string name="common_save">Salva</string>
+
+    <string name="receive_title">Ricevi file</string>
+    <string name="receive_waiting">In attesa di connessioni sulla rete locale…</string>
+    <string name="receive_port_error">Impossibile aprire la porta di ricezione. Chiudi altre app di trasferimento e riprova.</string>
+    <string name="receive_ip_label">IP:</string>
+    <string name="receive_stopped">Ricezione terminata.</string>
+    <string name="receive_stop">Smetti di attendere</string>
+    <string name="receive_incoming_title">Richiesta di trasferimento</string>
+    <string name="receive_incoming_from">%1$s vuole inviarti file:</string>
+    <string name="receive_incoming_files">file</string>
+    <string name="receive_incoming_untrusted">Dispositivo non ancora attendibile — verrà registrato all\'accettazione.</string>
+    <string name="receive_duplicate_ask">Alcuni file esistono già nella destinazione. Cosa fare?</string>
+    <string name="receive_accept">Accetta</string>
+    <string name="receive_reject">Rifiuta</string>
+    <string name="policy_ask">Chiedi</string>
+    <string name="policy_rename">Rinomina</string>
+    <string name="policy_overwrite">Sovrascrivi</string>
+    <string name="policy_skip">Salta</string>
+
+
+    <string name="transfers_empty">Nessun trasferimento in corso.</string>
+    <string name="transfers_peer">A %1$s</string>
+    <string name="transfers_peer_received">Da %1$s</string>
+    <string name="transfers_files_summary">%1$d file · %2$s</string>
+    <string name="transfers_progress_detail">%1$s di %2$s (%3$d%%)</string>
+    <string name="action_pause">Pausa</string>
+    <string name="action_resume">Riprendi</string>
+    <string name="action_cancel">Annulla</string>
+    <string name="state_pending">In coda</string>
+    <string name="state_connecting">Connessione</string>
+    <string name="state_transferring">Trasferimento</string>
+    <string name="state_paused">In pausa</string>
+    <string name="state_completed">Completato</string>
+    <string name="state_failed">Non riuscito</string>
+    <string name="state_canceled">Annullato</string>
+
+    <string name="history_empty">Ancora niente qui.</string>
+    <string name="history_clear">Cancella cronologia</string>
+    <string name="history_summary">%1$d file · %2$s</string>
+    <string name="history_location">Salvato in: %1$s</string>
+
+    <string name="settings_theme">Tema</string>
+    <string name="theme_dark">Scuro</string>
+    <string name="theme_light">Chiaro</string>
+    <string name="theme_auto">Automatico</string>
+    <string name="settings_language">Lingua</string>
+    <string name="language_system">Sistema</string>
+    <string name="settings_device_name">Nome del dispositivo</string>
+    <string name="settings_destination">Cartella di destinazione dei file ricevuti</string>
+    <string name="settings_destination_current">Attuale: %1$s</string>
+    <string name="settings_destination_pick">Scegli cartella</string>
+    <string name="settings_destination_default">Usa predefinita</string>
+    <string name="settings_duplicates">File duplicati</string>
+    <string name="settings_auto_accept">Accetta automaticamente dai dispositivi attendibili</string>
+    <string name="settings_auto_accept_desc">I trasferimenti dai dispositivi già associati iniziano senza conferma.</string>
+    <string name="settings_about">FileFlow — trasferimenti diretti sulla rete locale, senza internet. Connessioni autenticate e cifrate (TLS).</string>
+
+    <string name="receive_saved_snackbar">File salvato: %1$s</string>
+    <string name="notif_sending">Invio file…</string>
+    <string name="notif_receiving">Ricezione file…</string>
+    <string name="receive_always_on_hint">La ricezione resta attiva Finché FileFlow è aperto. Apri FileFlow sull\'altro dispositivo e invia direttamente.</string>
+    <string name="home_this_device">Questo dispositivo</string>
+    <string name="report_send">Invia rapporto del problema</string>
+    <string name="tv_pick_files_hint">Scegli i file a sinistra</string>
+    <string name="tv_selected_count">%1$d selezionato(i) — OK su un dispositivo invia</string>
+    <string name="saved_ok">Salvato con successo</string>
+    <string name="action_install">Installa</string>
+    <string name="action_clear_all">Cancella tutto</string>
+    <string name="transfers_active">In corso</string>
+    <string name="transfers_finished">Completati</string>
+    <string name="transfers_past">Precedenti</string>
+    <string name="action_refresh">Aggiorna</string>
+    <string name="notif_ready">Pronto per ricevere</string>
+    <string name="notif_transferring">Trasferimento in corso</string>
+    <string name="notif_progress_text">%1$d%% completato</string>
+    <string name="channel_progress">Trasferimenti</string>
+    <string name="channel_events">Eventi</string>
+
+    <string name="tv_home_hint">Usa le frecce del telecomando e OK per scegliere.</string>
+    <string name="media_video">Video</string>
+    <string name="media_photo">Foto</string>
+    <string name="media_audio">Musica</string>
+    <string name="media_download">Download</string>
+    <!-- Categorie di file -->
+    <string name="cat_all">Tutti</string>
+    <string name="cat_apps">App</string>
+    <string name="cat_videos">Video</string>
+    <string name="cat_images">Immagini</string>
+    <string name="cat_audio">Audio</string>
+    <string name="cat_documents">Documenti</string>
+    <string name="cat_other">Altro</string>
+</resources>

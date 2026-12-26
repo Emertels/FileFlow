@@ -1,0 +1,35 @@
+# Built application & release packages
+*.apk
+*.ap_
+*.aab
+
+# Gradle build cache & outputs
+.gradle/
+build/
+**/build/
+
+# Local configuration & credentials
+local.properties
+*.keystore
+*.jks
+*.p12
+
+# Android Studio & IntelliJ IDEA
+.idea/
+*.iml
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+*.ipr
+*.iws
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak

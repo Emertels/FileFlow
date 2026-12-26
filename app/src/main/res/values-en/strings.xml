@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FileFlow</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_transfers">Transfers</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home -->
+    <string name="home_send">Send</string>
+    <string name="home_send_desc">Pick files and choose the target device</string>
+    <string name="home_receive">Receive</string>
+    <string name="home_receive_desc">Wait for the transfer from the other device</string>
+    <string name="home_devices">Available devices</string>
+    <string name="home_no_devices">No devices found</string>
+    <string name="home_no_devices_hint">Make sure the other device is on the same Wi-Fi (or Ethernet) with FileFlow open. On the phone, use "Connect by IP" if detection fails.</string>
+    <string name="home_manual_ip">Connect by IP</string>
+    <string name="error_no_network">No local network available. Connect to a Wi-Fi network or Ethernet cable (works without internet).</string>
+
+    <!-- Send -->
+    <string name="send_title">Send files</string>
+    <string name="send_pick">Choose files</string>
+    <string name="send_pick_media">Photos and videos</string>
+    <string name="send_selected">%1$d file(s) · %2$s</string>
+    <string name="send_to">Send to</string>
+    <string name="send_start">Send now</string>
+    <string name="common_remove">Remove</string>
+    <string name="manual_title">Manual connection</string>
+    <string name="manual_hint">Type the IP of the receiving device. The first time, it asks for your confirmation on screen.</string>
+    <string name="manual_ip">IP address</string>
+    <string name="manual_port">Port</string>
+    <string name="common_connect">Connect</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_back">Back</string>
+    <string name="common_save">Save</string>
+
+    <!-- Receive -->
+    <string name="receive_title">Receive files</string>
+    <string name="receive_waiting">Waiting for connections on the local network…</string>
+    <string name="receive_port_error">Could not open the receiving port. Close other transfer apps and try again.</string>
+    <string name="receive_ip_label">IP:</string>
+    <string name="receive_stopped">Receiving stopped.</string>
+    <string name="receive_stop">Stop waiting</string>
+    <string name="receive_incoming_title">Transfer request</string>
+    <string name="receive_incoming_from">%1$s wants to send files:</string>
+    <string name="receive_incoming_files">file(s)</string>
+    <string name="receive_incoming_untrusted">Device not trusted yet — it will be registered when you accept.</string>
+    <string name="receive_duplicate_ask">Some files already exist in the destination. What should be done?</string>
+    <string name="receive_accept">Accept</string>
+    <string name="receive_reject">Reject</string>
+    <string name="policy_ask">Ask</string>
+    <string name="policy_rename">Rename</string>
+    <string name="policy_overwrite">Overwrite</string>
+    <string name="policy_skip">Skip</string>
+
+    <!-- QR reader -->
+
+    <!-- Transfers -->
+    <string name="transfers_empty">No transfers in progress.</string>
+    <string name="transfers_peer">To %1$s</string>
+    <string name="transfers_peer_received">From %1$s</string>
+    <string name="transfers_files_summary">%1$d file(s) · %2$s</string>
+    <string name="transfers_progress_detail">%1$s of %2$s (%3$d%%)</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="state_pending">Queued</string>
+    <string name="state_connecting">Connecting</string>
+    <string name="state_transferring">Transferring</string>
+    <string name="state_paused">Paused</string>
+    <string name="state_completed">Completed</string>
+    <string name="state_failed">Failed</string>
+    <string name="state_canceled">Canceled</string>
+
+    <!-- History -->
+    <string name="history_empty">Nothing here yet.</string>
+    <string name="history_clear">Clear history</string>
+    <string name="history_summary">%1$d file(s) · %2$s</string>
+    <string name="history_location">Saved to: %1$s</string>
+
+    <!-- Settings -->
+    <string name="settings_theme">Theme</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_auto">Automatic</string>
+    <string name="settings_language">Language</string>
+    <string name="language_system">System</string>
+    <string name="settings_device_name">Device name</string>
+    <string name="settings_destination">Destination folder for received files</string>
+    <string name="settings_destination_current">Current: %1$s</string>
+    <string name="settings_destination_pick">Choose folder</string>
+    <string name="settings_destination_default">Use default</string>
+    <string name="settings_duplicates">Duplicate files</string>
+    <string name="settings_auto_accept">Auto-accept from trusted devices</string>
+    <string name="settings_auto_accept_desc">Transfers from already paired devices start without confirmation.</string>
+    <string name="settings_about">FileFlow — direct transfers on the local network, no internet needed. Authenticated and encrypted (TLS) connections.</string>
+
+    <!-- Notifications -->
+    <string name="receive_saved_snackbar">File saved: %1$s</string>
+    <string name="notif_sending">Sending files…</string>
+    <string name="notif_receiving">Receiving files…</string>
+    <string name="receive_always_on_hint">Receiving stays active whenever FileFlow is open. Open FileFlow on the other device and send directly.</string>
+    <string name="home_this_device">This device</string>
+    <string name="report_send">Send problem report</string>
+    <string name="tv_pick_files_hint">Pick files on the left</string>
+    <string name="tv_selected_count">%1$d selected — OK on a device sends it</string>
+    <string name="saved_ok">Saved successfully</string>
+    <string name="action_install">Install</string>
+    <string name="action_clear_all">Clear all</string>
+    <string name="transfers_active">In progress</string>
+    <string name="transfers_finished">Completed</string>
+    <string name="transfers_past">Earlier</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="notif_ready">Ready to receive</string>
+    <string name="notif_transferring">Transfer in progress</string>
+    <string name="notif_progress_text">%1$d%% completed</string>
+    <string name="channel_progress">Transfers</string>
+    <string name="channel_events">Events</string>
+
+    <!-- TV -->
+    <string name="tv_home_hint">Use the remote arrows and OK to choose.</string>
+    <string name="media_video">Videos</string>
+    <string name="media_photo">Photos</string>
+    <string name="media_audio">Music</string>
+    <string name="media_download">Downloads</string>
+    <!-- File categories -->
+    <string name="cat_all">All</string>
+    <string name="cat_apps">Apps</string>
+    <string name="cat_videos">Videos</string>
+    <string name="cat_images">Images</string>
+    <string name="cat_audio">Audio</string>
+    <string name="cat_documents">Documents</string>
+    <string name="cat_other">Other</string>
+</resources>
