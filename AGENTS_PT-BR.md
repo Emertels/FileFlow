@@ -131,10 +131,10 @@ C:\Projetos\Projetos APKS\FileFlow\
 ### 1. Injeção Manual de Dependências (Zero Frameworks Pesados)
 - **Decisão:** NÃO utilize bibliotecas reflexivas ou geradoras de código como Dagger, Hilt ou Koin.
 - **Justificativa:** O FileFlow foi projetado para inicialização instantânea em TV Boxes baratas com processadores Cortex-A53 e apenas 1 GB ou 2 GB de memória RAM.
-- **Padrão:** Injeção manual via [`AppGraph.kt`](file:///C:/Projetos/Projetos%20APKS/FileFlow/app/src/main/kotlin/com/fileflow/app/AppGraph.kt). Todas as instâncias essenciais (`engine`, `destination`, `nsd`, `broadcast`, `trustedStore`, `db`) residem no contêiner `AppGraph`, acessado centralmente via `FileFlowApp.graph`.
+- **Padrão:** Injeção manual via [`AppGraph.kt`](app/src/main/kotlin/com/fileflow/app/AppGraph.kt). Todas as instâncias essenciais (`engine`, `destination`, `nsd`, `broadcast`, `trustedStore`, `db`) residem no contêiner `AppGraph`, acessado centralmente via `FileFlowApp.graph`.
 
 ### 2. Paradigma de Interface Dupla (Celular vs Android TV)
-- **Detecção:** A classe [`MainActivity.kt`](file:///C:/Projetos/Projetos%20APKS/FileFlow/app/src/main/kotlin/com/fileflow/app/MainActivity.kt) invoca `AppGraph.isTvDevice()`, verificando `UI_MODE_TYPE_TELEVISION` e a flag do sistema `FEATURE_LEANBACK`.
+- **Detecção:** A classe [`MainActivity.kt`](app/src/main/kotlin/com/fileflow/app/MainActivity.kt) invoca `AppGraph.isTvDevice()`, verificando `UI_MODE_TYPE_TELEVISION` e a flag do sistema `FEATURE_LEANBACK`.
 - **Modo Celular (`ui/mobile/MobileApp.kt`):** Interface Material 3 por toque com barra de navegação inferior, folhas de ação modais e seletor de fotos nativo do sistema.
 - **Modo TV (`ui/tv/TvApp.kt`):** Desenvolvido com `androidx.tv.material3.*`.
   - *Regra do D-Pad:* Qualquer elemento clicável deve receber e transferir foco via controle remoto (Cima/Baixo/Esquerda/Direita/OK/Voltar).
@@ -156,7 +156,7 @@ C:\Projetos\Projetos APKS\FileFlow\
   $$\text{Fingerprint} = \text{hex}(\text{SHA-256}(\text{Certificate.getEncoded}()))$$
 
 ### 2. Confiança na Primeira Conexão (TOFU) e Fixação
-- Conexões de entrada e saída são interceptadas por [`PinningTrustManager`](file:///C:/Projetos/Projetos%20APKS/FileFlow/core/pairing/src/main/kotlin/com/fileflow/core/pairing/PinningTrustManager.kt).
+- Conexões de entrada e saída são interceptadas por [`PinningTrustManager`](core/pairing/src/main/kotlin/com/fileflow/core/pairing/PinningTrustManager.kt).
 - Quando o par já é conhecido, o TrustManager compara o hash do certificado recebido com o gravado no banco de dados; qualquer divergência rejeita a conexão imediatamente com `CertificateException`.
 - Na primeira conexão:
   - **Pareamento por QR Code:** O QR Code codifica `FF1:<base64url(JSON)>` contendo o IP, a porta, o token temporário e a impressão digital do certificado. O cliente conecta já fixando o certificado do par.
@@ -203,7 +203,7 @@ O transporte ocorre na porta TCP `41747`. Todos os pacotes contam com um cabeça
 
 ## 🗄️ 6. Compatibilidade de Armazenamento no Android
 
-A classe [`DestinationManager.kt`](file:///C:/Projetos/Projetos%20APKS/FileFlow/core/storage/src/main/kotlin/com/fileflow/core/storage/DestinationManager.kt) lida com as particularidades das diferentes versões do Android:
+A classe [`DestinationManager.kt`](core/storage/src/main/kotlin/com/fileflow/core/storage/DestinationManager.kt) lida com as particularidades das diferentes versões do Android:
 
 1. **Storage Access Framework (SAF Tree URI):** Quando o usuário seleciona uma pasta personalizada, as operações ocorrem diretamente via `DocumentFile`.
 2. **Android 10+ (API 29+) MediaStore:** Grava na coleção pública `MediaStore.Downloads` marcando `IS_PENDING = 1` durante o download e liberando com `IS_PENDING = 0` após a verificação.
@@ -225,7 +225,7 @@ Os módulos centrais são construídos em Kotlin puro (JVM) e executam de maneir
 ```
 
 ### Destaque de Teste
-- [`TransferEndToEndTest.kt`](file:///C:/Projetos/Projetos%20APKS/FileFlow/core/transport/src/test/kotlin/com/fileflow/core/transport/TransferEndToEndTest.kt): Inicia um servidor TLS em memória, gera identidades criptográficas, conecta o cliente, transfere arquivos múltiplos, derruba intencionalmente a conexão no meio, reconecta, valida a retomada a partir dos offsets e confirma o hash SHA-256 final.
+- [`TransferEndToEndTest.kt`](core/transport/src/test/kotlin/com/fileflow/core/transport/TransferEndToEndTest.kt): Inicia um servidor TLS em memória, gera identidades criptográficas, conecta o cliente, transfere arquivos múltiplos, derruba intencionalmente a conexão no meio, reconecta, valida a retomada a partir dos offsets e confirma o hash SHA-256 final.
 
 ---
 
