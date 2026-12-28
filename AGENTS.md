@@ -131,10 +131,10 @@ C:\Projetos\Projetos APKS\FileFlow\
 ### 1. Zero Heavy DI Frameworks
 - **Decision:** Do NOT introduce Dagger, Hilt, or Koin into this project.
 - **Rationale:** FileFlow is designed to launch and run instantly on low-end Android TV boxes with as little as 1 GB RAM and sluggish quad-core Cortex-A53 processors.
-- **Pattern:** Manual Dependency Injection via [`AppGraph.kt`](file:///C:/Projetos/Projetos%20APKS/FileFlow/app/src/main/kotlin/com/fileflow/app/AppGraph.kt). All major singletons (`engine`, `destination`, `nsd`, `broadcast`, `trustedStore`, `db`) are instantiated cleanly inside `AppGraph` and accessed via `FileFlowApp.graph`.
+- **Pattern:** Manual Dependency Injection via [`AppGraph.kt`](app/src/main/kotlin/com/fileflow/app/AppGraph.kt). All major singletons (`engine`, `destination`, `nsd`, `broadcast`, `trustedStore`, `db`) are instantiated cleanly inside `AppGraph` and accessed via `FileFlowApp.graph`.
 
 ### 2. Dual UI Paradigm (Mobile vs Android TV)
-- **Branching:** [`MainActivity.kt`](file:///C:/Projetos/Projetos%20APKS/FileFlow/app/src/main/kotlin/com/fileflow/app/MainActivity.kt) evaluates `AppGraph.isTvDevice()`, which checks `UI_MODE_TYPE_TELEVISION` and system feature `FEATURE_LEANBACK`.
+- **Branching:** [`MainActivity.kt`](app/src/main/kotlin/com/fileflow/app/MainActivity.kt) evaluates `AppGraph.isTvDevice()`, which checks `UI_MODE_TYPE_TELEVISION` and system feature `FEATURE_LEANBACK`.
 - **Mobile (`ui/mobile/MobileApp.kt`):** Standard Jetpack Compose Material 3 with bottom bar navigation, swipe interactions, modal bottom sheets, system photo picker, and touch tap targets.
 - **Android TV (`ui/tv/TvApp.kt`):** Built strictly with `androidx.tv.material3.*`. 
   - *D-Pad Rule:* Every interactive element must support D-Pad focus traversal (Up/Down/Left/Right/Center-OK/Back).
@@ -157,7 +157,7 @@ C:\Projetos\Projetos APKS\FileFlow\
   $$\text{Fingerprint} = \text{hex}(\text{SHA-256}(\text{Certificate.getEncoded}()))$$
 
 ### 2. Trust On First Use (TOFU) & `PinningTrustManager`
-- Both client and server sockets validate certificates through [`PinningTrustManager`](file:///C:/Projetos/Projetos%20APKS/FileFlow/core/pairing/src/main/kotlin/com/fileflow/core/pairing/PinningTrustManager.kt).
+- Both client and server sockets validate certificates through [`PinningTrustManager`](core/pairing/src/main/kotlin/com/fileflow/core/pairing/PinningTrustManager.kt).
 - When a known peer connects, the manager verifies that its presented certificate SHA-256 matches the stored fingerprint. Any mismatch causes an immediate `CertificateException` and socket closure.
 - On first-time connections without a prior fingerprint:
   - **QR Code Flow:** The QR encodes `FF1:<base64url(JSON)>`, which includes the receiver's IP, port, ephemeral token, and certificate fingerprint. The client connects with pinning pre-configured.
@@ -221,7 +221,7 @@ stateDiagram-v2
 
 ## 🗄️ 6. Storage Management & Compatibility Layers
 
-Storage operations are centralized in [`DestinationManager.kt`](file:///C:/Projetos/Projetos%20APKS/FileFlow/core/storage/src/main/kotlin/com/fileflow/core/storage/DestinationManager.kt). It transparently navigates three distinct Android storage eras:
+Storage operations are centralized in [`DestinationManager.kt`](core/storage/src/main/kotlin/com/fileflow/core/storage/DestinationManager.kt). It transparently navigates three distinct Android storage eras:
 
 1. **Storage Access Framework (SAF Tree URI):** If the user selects a custom folder via the system directory picker, files are written directly through `DocumentFile`.
 2. **Android 10+ (API 29+) MediaStore:** Uses `MediaStore.Downloads.EXTERNAL_CONTENT_URI` with `IS_PENDING = 1` while receiving, clearing `IS_PENDING = 0` upon completion.
@@ -253,7 +253,7 @@ The core modules are 100% JVM-based and can be tested without launching an Andro
 ```
 
 ### Key Automated Tests
-- [`TransferEndToEndTest.kt`](file:///C:/Projetos/Projetos%20APKS/FileFlow/core/transport/src/test/kotlin/com/fileflow/core/transport/TransferEndToEndTest.kt): Spins up an in-memory `IncomingServer` on `127.0.0.1`, generates TLS identities on the fly, connects an `OutgoingTransfer`, transfers multiple files, asserts SHA-256 matches, artificially drops the socket mid-stream, reconnects, tests resumption from intermediate offsets, and verifies final integrity.
+- [`TransferEndToEndTest.kt`](core/transport/src/test/kotlin/com/fileflow/core/transport/TransferEndToEndTest.kt): Spins up an in-memory `IncomingServer` on `127.0.0.1`, generates TLS identities on the fly, connects an `OutgoingTransfer`, transfers multiple files, asserts SHA-256 matches, artificially drops the socket mid-stream, reconnects, tests resumption from intermediate offsets, and verifies final integrity.
 
 ---
 
